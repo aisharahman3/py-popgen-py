@@ -4,7 +4,7 @@ build-backend = "flit_core.buildapi"
 
 [project]
 authors = [{name = "Grace Okoro"}]
-name = "popgen"
+name = "popgen-py"
 dynamic = ["version"]
 description = "Hardy-Weinberg, natural selection and Wright-Fisher genetic drift."
 readme = "README.md"
@@ -16,4 +16,4 @@ classifiers = [
 ]
 
 [tool.flit.module]
-name = "popgen"
+name = "popgen-py"
