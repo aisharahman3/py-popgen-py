@@ -16,4 +16,4 @@ classifiers = [
 ]
 
 [tool.flit.module]
-name = "popgen-py"
+name = "popgen"
