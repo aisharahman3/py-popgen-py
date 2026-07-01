@@ -1,0 +1,19 @@
+[build-system]
+requires = ["flit_core>=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+authors = [{name = "Grace Okoro"}]
+name = "popgen"
+dynamic = ["version"]
+description = "Hardy-Weinberg, natural selection and Wright-Fisher genetic drift."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Unlicense"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+]
+
+[tool.flit.module]
+name = "popgen"
